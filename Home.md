@@ -13,6 +13,7 @@ Welcome to the MaterialCounter wiki!
 - target_material (int or long) 
 - per_material (int or long)
 - now_material (int or long)
+- target_set_flag (bool)
 
 ユーザが編集可能
 - target_material (int or long) 
